@@ -11,8 +11,10 @@ reclaim the bounty of a claimed task whose deadline passed without
 completion.
 
 **Status (2026-12-10):** 19/19 tests pass (`gno test`, verified locally
-with Gno v1.8.0). Not yet deployed to testnet — deployment is pending a
-faucet grant (see "Deploying" below). Demo video: coming soon.
+with Gno v1.8.0). Deployed to the Onyx testnet:
+https://onyx.testnets.gno.land/r/g1hyl3d6lxevpapq402f8ve6rqrc9rv8gusy0hgf/tavernboard
+(deployment tx `/2tuE1qshlPw32jjSaVgW3ewOoFYbnlFJJhtv552Hws=`, block
+1759454). Demo video: coming soon.
 
 Original work written for the hackathon. No code was copied from any
 existing realm (boards, questboard, cellar_cask, or other entries); API
@@ -147,9 +149,16 @@ verified.)
 
 ## Deploying
 
-This realm is **not deployed** and this repo performs no deployment.
+Deployed to the Onyx testnet on 2026-12-10:
+https://onyx.testnets.gno.land/r/g1hyl3d6lxevpapq402f8ve6rqrc9rv8gusy0hgf/tavernboard
+(chain `onyx-1`, path
+`gno.land/r/g1hyl3d6lxevpapq402f8ve6rqrc9rv8gusy0hgf/tavernboard`).
+Deployment tx hash (base64)
+`/2tuE1qshlPw32jjSaVgW3ewOoFYbnlFJJhtv552Hws=`
+(hex `ff6b6e135aac8653f0df68e349a5605b77b03a81586e794524986dbf9e761f0b`),
+block height 1759454, gas used 17,352,715.
 
-To deploy under your own namespace:
+To deploy your own copy under a different namespace:
 
 1. Pick your namespace. The simplest is your own address-based
    namespace, `gno.land/r/<your-g1-address>/tavernboard` — every
