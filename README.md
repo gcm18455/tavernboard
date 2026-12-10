@@ -14,7 +14,10 @@ completion.
 with Gno v1.8.0). Deployed to the Onyx testnet:
 https://onyx.testnets.gno.land/r/g1hyl3d6lxevpapq402f8ve6rqrc9rv8gusy0hgf/tavernboard
 (deployment tx `/2tuE1qshlPw32jjSaVgW3ewOoFYbnlFJJhtv552Hws=`, block
-1759454). Demo video: coming soon.
+1759454). Demo video:
+https://raw.githubusercontent.com/gcm18455/tavernboard/main/demo/tavernboard-demo.mp4
+(also on the repo's blob page:
+https://github.com/gcm18455/tavernboard/blob/main/demo/tavernboard-demo.mp4).
 
 Original work written for the hackathon. No code was copied from any
 existing realm (boards, questboard, cellar_cask, or other entries); API
